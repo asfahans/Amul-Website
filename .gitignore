@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.*
+*.local
+ezgif-16534aea0e53e12b-jpg
+.vscode/
+.idea/
